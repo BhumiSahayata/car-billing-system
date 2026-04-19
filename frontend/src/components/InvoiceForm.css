@@ -1,0 +1,184 @@
+/* InvoiceForm.css – scoped overrides for the invoice form page */
+
+.invoice-form-container {
+  max-width: 700px;
+  width: 95%;
+  margin: 20px auto;
+  background: #ffffff;
+  border: 1px solid #E5E3DB;
+  border-radius: 16px;
+  padding: 32px;
+}
+
+.invoice-form-container h2 {
+  font-family: 'Syne', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #1C1C1E;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #E5E3DB;
+}
+
+.invoice-form-container label {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  color: #5A5A5A;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  margin-bottom: 7px;
+}
+
+.invoice-form-container select {
+  width: 100%;
+  background: #F8F7F3;
+  border: 1.5px solid #E5E3DB;
+  border-radius: 8px;
+  padding: 10px 13px;
+  font-size: 14px;
+  font-family: 'DM Sans', sans-serif;
+  color: #1C1C1E;
+  outline: none;
+  margin-bottom: 22px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%235A5A5A' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+}
+
+.invoice-form-container select:focus {
+  border-color: #2563EB;
+  background-color: #fff;
+  box-shadow: 0 0 0 3px rgba(37,99,235,0.10);
+}
+
+.service-list {
+  border: 1.5px solid #E5E3DB;
+  border-radius: 10px;
+  overflow: hidden;
+  max-height: 290px;
+  overflow-y: auto;
+  background: #F8F7F3;
+  margin-bottom: 20px;
+}
+
+.service-item-check {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 11px 15px;
+  border-bottom: 1px solid #E5E3DB;
+  cursor: pointer;
+  transition: background 0.15s;
+  border-radius: 8px;
+}
+
+.service-item-check:last-child { border-bottom: none; }
+.service-item-check:hover { background: #f9fafb; }
+
+.service-item-check label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 400;
+  color: #1C1C1E;
+  text-transform: none;
+  letter-spacing: 0;
+  margin-bottom: 0;
+}
+
+.service-item-check input[type=checkbox] {
+  width: 16px;
+  height: 16px;
+  accent-color: #2563EB;
+}
+
+/* Generate button */
+.generate-btn {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background: #2563EB;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  font-family: 'DM Sans', sans-serif;
+  cursor: pointer;
+  transition: all 0.16s;
+  letter-spacing: 0.01em;
+}
+
+.generate-btn:hover {
+  background: #1D4ED8;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 14px rgba(37,99,235,0.35);
+}
+
+.generate-btn:disabled {
+  background: #93BBFD;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Print button – green, clearly visible */
+.print-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 22px;
+  background: #16A34A;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: 'DM Sans', sans-serif;
+  cursor: pointer;
+  margin-top: 16px;
+  transition: all 0.16s;
+}
+
+.print-btn:hover {
+  background: #15803D;
+  box-shadow: 0 4px 14px rgba(22,163,74,0.35);
+  transform: translateY(-1px);
+}
+
+.no-service-text {
+  color: #A8A6A0;
+  text-align: center;
+  padding: 24px;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .invoice-form-container {
+    padding: 18px;
+  }
+}
+
+select,
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+@media (max-width: 600px) {
+  .service-item-check {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+}
